@@ -128,9 +128,6 @@ Resume upload feature
 
 Feel free to fork and improve this project.
 
-📄 License
-
-This project is open-source and free to use.
 
 💡 Author
 
